@@ -1,0 +1,37 @@
+{
+  "business": "The Barbershop",
+  "vertical": "barber",
+  "category": "Barbershop",
+  "city": "Tulsa OK",
+  "slug": "the-barbershop",
+  "art_direction": "Slate + teal modern cut; refined serif + clean body",
+  "theme_key": "slate-teal",
+  "layout_variant": 2,
+  "colors": {
+    "ink": "#1A2228",
+    "paper": "#F3F6F7",
+    "accent": "#1FA7A0",
+    "secondary": "#F0A202"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(918) 663-1334",
+    "address": "8159 E 31st St Suite A, Tulsa OK 74145",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
